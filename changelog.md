@@ -1,4 +1,6 @@
 
 CHANGELOG:
 
-- Add custom font support (using .ttf files)
+- Fix issues with sta creator
+- Remove AtlasOS/ReviOS because ir was very outdated
+- Minor bug fixes
