@@ -2,5 +2,5 @@
 CHANGELOG:
 
 - Fix issues with sta creator
-- Remove AtlasOS/ReviOS because ir was very outdated
+- Remove AtlasOS/ReviOS because it was very outdated
 - Minor bug fixes
